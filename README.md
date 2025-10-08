@@ -25,3 +25,11 @@ IF scissors is chosen THEN
 - scissors against rock returns LOSE
 - scissors against paper returns WIN
 ENDIF
+
+Update with ui
+- Remove logic that plays five rounds
+- Create 3 buttons for rock, scissors, and paper.
+- Add event listener's that call playRound function, correctly connected to playerSelection.
+- Add div to display results and change all console.log's into DOM.
+- Display the score each round and anounce a winner of the game.
+
